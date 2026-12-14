@@ -338,7 +338,7 @@ const generateHtmlForLanguage = (lang, inputPath, outputPath) => {
                 </div>
                 <div class="footer-right">
                     <a href="https://github.com/s00d/switchshuttle/" class="footer-link">GitHub</a>
-                    <a href="https://boosty.to/s00d" class="footer-link">Donate</a>
+                    <a href="https://dalink.to/s00d88" class="footer-link">Donate</a>
                 </div>
             </div>
         </footer>
